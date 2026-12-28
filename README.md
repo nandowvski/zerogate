@@ -7,6 +7,7 @@ Corrida de drone em 3D que roda no navegador, no computador e no celular.
 - **Dois modos:** Circuito, com anéis em volta da ilha, e Realidades, em que cada portal leva a outro mundo. Quem foge da rota é pego por alguém do lugar.
 - **Corrida:** 2, 3 ou 5 minutos, com um caminho diferente em cada volta, nitro fora da rota e vácuo para quem vem atrás.
 - **Quem corre:** bots, treino 3x3 ou até 6 pessoas numa sala por código.
+- **Contas:** login, lobby com chat, amigos, guildas e ranking.
 - **Progresso:** 40 patentes, moedas e pinturas lendárias.
 - **Música:** um tema próprio, com um arranjo para cada realidade.
 

@@ -247,7 +247,7 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.m
 const VMAX = 34, VNITRO = 43, VACUO = .075;               // m/s, m/s com nitro, ganho no vácuo (7,5%)
 const GIRO = 1.9, SUBIDA = 15, MAX_JOG = 6;                 // rad/s, m/s, pessoas por sala
 /* Servidor de contas (Supabase). Vazio, o jogo funciona sem contas e guarda tudo no navegador. A chave é a pública. */
-const SERVIDOR = window.ZERO_GATE_SERVIDOR || { url: '', chave: '' };
+const SERVIDOR = window.ZERO_GATE_SERVIDOR || { url: 'https://jradnbjojuvmcffouptu.supabase.co', chave: 'sb_publishable_jaH9NcqC1Z1a5136UDAGPQ_yZQLBm9L' };
 const PONTOS = [10, 8, 6, 5, 4, 3], CEQ = ['#ffd23f', '#5fd4ff'];   // corrida 3x3: pontos por colocação e cor de cada equipe
 const DIFS = [                                              // velocidade dos rivais e ajuda ao piloto
   { rival: 27, ajudaAlt: 1, ajudaDir: .4 }, { rival: 30.5, ajudaAlt: .55, ajudaDir: 0 }, { rival: 34, ajudaAlt: 0, ajudaDir: 0 }];
