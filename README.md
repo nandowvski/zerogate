@@ -22,4 +22,6 @@ Corrida de drone em 3D que roda no navegador, no computador e no celular.
 | Voltar à pista | R | □ | X |
 | Pausar | P | Options | Start |
 
+Em **Configurações** dá para trocar qualquer botão do controle ou do teclado, o volume e a qualidade da imagem.
+
 O jogo inteiro está em `index.html`. Os ajustes de velocidade ficam no começo do código.
