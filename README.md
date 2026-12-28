@@ -4,7 +4,7 @@ Corrida de drone em 3D que roda no navegador, no computador e no celular.
 
 **Jogar:** https://nandowvski.github.io/zerogate/
 
-- **Dois modos:** Circuito, com anéis em volta da ilha, e Realidades, em que cada portal leva a outro mundo.
+- **Dois modos:** Circuito, com anéis em volta da ilha, e Realidades, em que cada portal leva a outro mundo. Quem foge da rota é pego por alguém do lugar.
 - **Corrida:** 2, 3 ou 5 minutos, com um caminho diferente em cada volta, nitro fora da rota e vácuo para quem vem atrás.
 - **Quem corre:** bots, treino 3x3 ou até 6 pessoas numa sala por código.
 - **Progresso:** 40 patentes, moedas e pinturas lendárias.
